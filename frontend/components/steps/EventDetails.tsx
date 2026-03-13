@@ -1,7 +1,7 @@
 'use client';
 import { useState } from 'react';
 
-const EVENT_TYPES = ['Wedding', 'Corporate Event', 'Birthday Party', 'Concert', 'Festival', 'Conference', 'Gala', 'Product Launch', 'Other'];
+const EVENT_TYPES = ['Wedding', 'Engagement Ceremony', 'Reception', 'Birthday Party', 'Corporate Event', 'Sangeet', 'Mehendi', 'Haldi', 'Concert', 'Festival', 'Conference', 'Product Launch', 'Other'];
 
 interface Props {
   data: { eventName: string; eventType: string; startDate: string; endDate: string; location: string; venue: string };
@@ -36,7 +36,7 @@ export default function Step1EventDetails({ data, onUpdate, onNext }: Props) {
       <div className="space-y-4">
         <div>
           <label className="block text-sm font-medium text-gray-700 mb-1">Event Name *</label>
-          <input type="text" value={data.eventName} onChange={e => handleChange('eventName', e.target.value)} placeholder="e.g., Sarah & John's Wedding" className={`w-full border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-purple-500 ${errors.eventName ? 'border-red-400' : 'border-gray-300'}`} />
+          <input type="text" value={data.eventName} onChange={e => handleChange('eventName', e.target.value)} placeholder="e.g., Priya & Rahul's Wedding" className={`w-full border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-purple-500 ${errors.eventName ? 'border-red-400' : 'border-gray-300'}`} />
           {errors.eventName && <p className="text-red-500 text-xs mt-1">{errors.eventName}</p>}
         </div>
 
@@ -64,7 +64,7 @@ export default function Step1EventDetails({ data, onUpdate, onNext }: Props) {
 
         <div>
           <label className="block text-sm font-medium text-gray-700 mb-1">Location *</label>
-          <input type="text" value={data.location} onChange={e => handleChange('location', e.target.value)} placeholder="e.g., New York, NY" className={`w-full border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-purple-500 ${errors.location ? 'border-red-400' : 'border-gray-300'}`} />
+          <input type="text" value={data.location} onChange={e => handleChange('location', e.target.value)} placeholder="e.g., Mumbai, Maharashtra" className={`w-full border rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-purple-500 ${errors.location ? 'border-red-400' : 'border-gray-300'}`} />
           {errors.location && <p className="text-red-500 text-xs mt-1">{errors.location}</p>}
         </div>
 

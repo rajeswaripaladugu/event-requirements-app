@@ -15,7 +15,7 @@ interface Props {
 }
 
 const PLANNER_SERVICES = ['Venue Selection', 'Catering', 'Decoration', 'Entertainment', 'Photography', 'Transportation', 'Budget Management', 'Guest Management'];
-const PERFORMER_TYPES = ['Solo Musician', 'Band', 'DJ', 'Dancer', 'Comedian', 'Magician', 'Speaker', 'Other'];
+const PERFORMER_TYPES = ['Solo Musician', 'Band', 'DJ', 'Classical Dancer', 'Bollywood Dancer', 'Comedian', 'Magician', 'Anchor/Host', 'Other'];
 const CREW_ROLES = ['AV Technician', 'Sound Engineer', 'Lighting Technician', 'Stage Manager', 'Camera Operator', 'Production Assistant', 'Security', 'Setup Crew'];
 
 function PlannerForm({ data, onUpdate }: { data: any; onUpdate: (d: any) => void }) {
@@ -38,7 +38,7 @@ function PlannerForm({ data, onUpdate }: { data: any; onUpdate: (d: any) => void
           <label className="block text-sm font-medium text-gray-700 mb-1">Budget Range</label>
           <select value={data.budget} onChange={e => onUpdate({ ...data, budget: e.target.value })} className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-purple-500">
             <option value="">Select range...</option>
-            {['Under $1,000', '$1,000 - $5,000', '$5,000 - $10,000', '$10,000 - $25,000', '$25,000+'].map(b => <option key={b} value={b}>{b}</option>)}
+            {['Under ₹50,000', '₹50,000 - ₹2,00,000', '₹2,00,000 - ₹5,00,000', '₹5,00,000 - ₹10,00,000', '₹10,00,000+'].map(b => <option key={b} value={b}>{b}</option>)}
           </select>
         </div>
         <div>
@@ -86,14 +86,14 @@ function PerformerForm({ data, onUpdate }: { data: any; onUpdate: (d: any) => vo
         </div>
         <div>
           <label className="block text-sm font-medium text-gray-700 mb-1">Genre / Style</label>
-          <input type="text" value={data.genre} onChange={e => onUpdate({ ...data, genre: e.target.value })} placeholder="e.g., Jazz, Pop, Classical" className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-purple-500" />
+          <input type="text" value={data.genre} onChange={e => onUpdate({ ...data, genre: e.target.value })} placeholder="e.g., Bollywood, Classical, Filmi" className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-purple-500" />
         </div>
       </div>
       <div>
         <label className="block text-sm font-medium text-gray-700 mb-1">Budget Range</label>
         <select value={data.budget} onChange={e => onUpdate({ ...data, budget: e.target.value })} className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-purple-500">
           <option value="">Select range...</option>
-          {['Under $500', '$500 - $1,500', '$1,500 - $5,000', '$5,000 - $15,000', '$15,000+'].map(b => <option key={b} value={b}>{b}</option>)}
+          {['Under ₹10,000', '₹10,000 - ₹50,000', '₹50,000 - ₹2,00,000', '₹2,00,000 - ₹5,00,000', '₹5,00,000+'].map(b => <option key={b} value={b}>{b}</option>)}
         </select>
       </div>
       <div>
@@ -148,7 +148,7 @@ function CrewForm({ data, onUpdate }: { data: any; onUpdate: (d: any) => void })
           <label className="block text-sm font-medium text-gray-700 mb-1">Budget Range</label>
           <select value={data.budget} onChange={e => onUpdate({ ...data, budget: e.target.value })} className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-purple-500">
             <option value="">Select range...</option>
-            {['Under $500', '$500 - $2,000', '$2,000 - $5,000', '$5,000+'].map(b => <option key={b} value={b}>{b}</option>)}
+            {['Under ₹10,000', '₹10,000 - ₹50,000', '₹50,000 - ₹1,50,000', '₹1,50,000+'].map(b => <option key={b} value={b}>{b}</option>)}
           </select>
         </div>
       </div>
